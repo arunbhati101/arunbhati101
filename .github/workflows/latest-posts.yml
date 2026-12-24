@@ -1,0 +1,21 @@
+name: Latest blog posts
+
+on:
+  push:
+    branches: [master]
+  schedule:
+    - cron: "0 21 * * *"   # 02:30 IST, after the website's daily deploy
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://arunbhati.com/feed.xml"
+          max_post_count: 3
