@@ -35,8 +35,8 @@
 
 <!-- BLOG-POST-LIST:START -->
 - [How we cut our AWS bill by 33%](https://arunbhati.com/blog/aws-bill-cut-by-33-percent)
-- [Treat every LLM call like an unreliable third-party API](https://arunbhati.com/blog/treat-llm-calls-like-unreliable-apis)
-- [The ADR habit: one page per decision, written before the code](https://arunbhati.com/blog/the-adr-habit)
+- [Architecture first, not prompt first: how I work with coding agents](https://arunbhati.com/blog/architecture-first-not-prompt-first)
+- [Before generated code ships to production: four questions to answer](https://arunbhati.com/blog/before-generated-code-ships-to-production)
 <!-- BLOG-POST-LIST:END -->
 
 More at [arunbhati.com/blog](https://arunbhati.com/blog)
